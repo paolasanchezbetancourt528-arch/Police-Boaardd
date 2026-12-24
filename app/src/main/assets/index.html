@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="es" data-style="exp" data-mode="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no,viewport-fit=cover">
+<meta name="color-scheme" content="light dark">
+<title>Police Board</title>
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="appbg"></div>
+<div id="app">
+  <section id="home" class="screen"></section>
+  <section id="boardScreen" class="screen">
+    <header class="top" id="btop">
+      <button class="ib" id="bBack" aria-label="Volver">&#8203;</button>
+      <h1 id="bTitle"></h1>
+      <button class="ib" id="bUndo" aria-label="Deshacer"></button>
+      <button class="ib" id="bRedo" aria-label="Rehacer"></button>
+      <button class="ib" id="bSearch" aria-label="Buscar"></button>
+      <button class="ib" id="bMore" aria-label="Más"></button>
+    </header>
+    <div class="stage" id="stage">
+      <div id="view">
+        <div id="world"><svg id="sv"><g id="sg"></g><path id="tmp" fill="none" stroke="#c8322b" stroke-width="3" stroke-dasharray="7 6" stroke-linecap="round"/></svg></div>
+      </div>
+      <div class="fabs">
+        <button class="fab" id="fThread" aria-label="Modo hilo"></button>
+        <button class="fab" id="fFit" aria-label="Ajustar vista"></button>
+        <button class="fab" id="fFocus" aria-label="Modo enfoque"></button>
+      </div>
+      <canvas id="mini"></canvas>
+      <div class="pill" id="pill"><span id="pillT"></span><button id="pillX" aria-label="Quitar filtro"></button></div>
+      <div class="hint-banner" id="hint"></div>
+      <div class="ctx" id="ctx"></div>
+      <div class="present" id="present"><button class="ib" id="pPrev"></button><div class="pt"><b id="pName"></b><span id="pCount"></span></div><button class="ib" id="pNext"></button><button class="ib" id="pClose"></button></div>
+    </div>
+  </section>
+  <section id="settings" class="screen"></section>
+  <nav id="nav"></nav>
+</div>
+<div id="overlays"></div>
+<div id="toast"></div>
+<div id="lock"></div>
+<script src="js/core.js"></script>
+<script src="js/board.js"></script>
+<script src="js/editors.js"></script>
+<script src="js/ui.js"></script>
+</body>
+</html>

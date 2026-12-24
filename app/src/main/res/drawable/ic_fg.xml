@@ -1,0 +1,15 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp" android:height="108dp"
+    android:viewportWidth="108" android:viewportHeight="108">
+    <!-- nota amarilla -->
+    <path android:fillColor="#F4D35E" android:pathData="M30,32 L58,30 L60,56 L32,58 Z" />
+    <!-- foto -->
+    <path android:fillColor="#F5F1E6" android:pathData="M52,50 L80,52 L78,80 L50,78 Z" />
+    <path android:fillColor="#3B4A6B" android:pathData="M55,54 L76,55.5 L75,70 L54,68.5 Z" />
+    <!-- hilo -->
+    <path android:strokeColor="#C62828" android:strokeWidth="2.2" android:strokeLineCap="round"
+        android:pathData="M45,35 C58,40 62,50 65,57" />
+    <!-- chinchetas -->
+    <path android:fillColor="#C62828" android:pathData="M45,35 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+    <path android:fillColor="#C62828" android:pathData="M65,57 m-3.2,0 a3.2,3.2 0 1,0 6.4,0 a3.2,3.2 0 1,0 -6.4,0" />
+</vector>

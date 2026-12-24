@@ -1,0 +1,45 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.e3.policeboard'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.e3.policeboard'
+        minSdk 29
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    // Clave fija: así cada compilación se instala como ACTUALIZACIÓN y no pierdes tus casos.
+    signingConfigs {
+        pb {
+            storeFile file('../keystore/pb.jks')
+            storePassword 'policeboard'
+            keyAlias 'pb'
+            keyPassword 'policeboard'
+        }
+    }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.pb
+        }
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.pb
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
+
+dependencies {
+    implementation 'androidx.core:core:1.13.1'
+}
